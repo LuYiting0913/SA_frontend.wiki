@@ -1,5 +1,4 @@
-Welcome to the SA_frontend wiki!
-# Team Assessment
+# Team Assessment Project
 
 ***
 This project implements a joint submission feature so that multiple students' grades can be accounted for in a single submission.
@@ -17,14 +16,22 @@ Rationale: Enable educators to create group assessment
 Changelog
 * Added a column in ground control table to enable the user to customize the maximum team size for a group assessment. 
 * Added an indicator for group assessment in assessment overview card. This indicator will ensure that students are promptly informed when an assessment involves group work, enabling them to prepare and collaborate accordingly.
+* Added max_team_size to AssessmentOverview type
+* Added max_team_size to Assessment type
+* Update submitHandler in GroundControl Type
 
-***
+Outstanding issues
+* An extra column can be incorporated to the table, showcasing the percentage of students successfully assigned to a group. This addition provides the course admin with a clearer overview of the team formation progress.
+* Standardise and clean up UI elements
+
+
 
 ### Feature 2: Teams creation button for group assessments (Team Formation). (Completed)
 Rationale: Enable educators to create teams for respective group assessment
 
 Changelog
 * Added team creation button under team formation page.
+* Added _BULK_UPLOAD_TEAM, CREATE_TEAM, DELETE_TEAM, FETCH_TEAM_FORMATION_OVERVIEWS, UPDATE_TEAM_ actions in backendSaga
 
 Notes
 * When forming a team, the user has the option to select one of the group assessments from the dropdown menu. The maximum number of students permissible in a group will be shown on the right side of the interface.
@@ -35,5 +42,19 @@ Notes
 
 ***
 
-### Feature 3: Teams edit button for group assessments (Team Formation). (Completed)
+### Feature 3: Collaborative editing (Assessment workspace). (In progress)
+
+### Feature 4: Teams information tab in assessment workspace. (Completed)
+Rationale: Enable students to view their teammates directly within the workspace.
+
+Changelog
+* Added team information tab in assessment workspace to display the team members
+
+### Feature 5: Migrate to tanstack table. (In Progress)
+
+Changelog
+* Migrated table in ground control to tanstack.
+* Added filter (by assessment types) for ground control table.
+
+
 
