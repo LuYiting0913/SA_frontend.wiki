@@ -7,7 +7,6 @@ Pull request:
 
 ## Main feature
 
-
 ***
 
 ### Feature 1: Team size edit button for group assessment (Ground Control). (Completed)
@@ -16,9 +15,9 @@ Rationale: Enable educators to create group assessment
 Changelog
 * Added a column in ground control table to enable the user to customize the maximum team size for a group assessment. 
 * Added an indicator for group assessment in assessment overview card. This indicator will ensure that students are promptly informed when an assessment involves group work, enabling them to prepare and collaborate accordingly.
-* Added max_team_size to AssessmentOverview type
-* Added max_team_size to Assessment type
-* Update submitHandler in GroundControl Type
+* Added `max_team_size` to `AssessmentOverview` type
+* Added `max_team_size` to `Assessment` type
+* Update `submitHandler` in `GroundControl` Type to handle change in max team size
 
 Outstanding issues
 * An extra column can be incorporated to the table, showcasing the percentage of students successfully assigned to a group. This addition provides the course admin with a clearer overview of the team formation progress.
@@ -31,8 +30,8 @@ Rationale: Enable educators to create teams for respective group assessment
 
 Changelog
 * Added team creation button under team formation page.
-* Added _BULK_UPLOAD_TEAM, CREATE_TEAM, DELETE_TEAM, FETCH_TEAM_FORMATION_OVERVIEWS, UPDATE_TEAM_ actions in backendSaga
-* Added Team and TeamMember type in backend
+* Added `BULK_UPLOAD_TEAM`, `CREATE_TEAM, DELETE_TEAM`, `FETCH_TEAM_FORMATION_OVERVIEWS`, `UPDATE_TEAM` actions in `backendSaga`
+* Added `Team` and `TeamMember` type in backend
 
 Notes
 * When forming a team, the user has the option to select one of the group assessments from the dropdown menu. The maximum number of students permissible in a group will be shown on the right side of the interface.
@@ -62,6 +61,9 @@ Outstanding issues
 Changelog
 * Migrated table in ground control to tanstack.
 * Added filter (by assessment types) for ground control table.
+
+Outstanding issues
+* Migrate all tables to tanstack
 
 
 
