@@ -32,12 +32,16 @@ Rationale: Enable educators to create teams for respective group assessment
 Changelog
 * Added team creation button under team formation page.
 * Added _BULK_UPLOAD_TEAM, CREATE_TEAM, DELETE_TEAM, FETCH_TEAM_FORMATION_OVERVIEWS, UPDATE_TEAM_ actions in backendSaga
+* Added Team and TeamMember type in backend
 
 Notes
 * When forming a team, the user has the option to select one of the group assessments from the dropdown menu. The maximum number of students permissible in a group will be shown on the right side of the interface.
 * When selecting students for a team, the user can pick individual students from the dropdown list. An error message will be shown if he user surpasses the maximum number limit specified for the team.
 * The user can create multiple teams simultaneously. 
 * Once students are already assigned to a group, they cannot be selected again for inclusion in another team. This restriction ensures that each student is only part of one group for each group assessment.
+
+Outstanding issues
+* Standardise and clean up UI elements
 
 
 ***
@@ -50,11 +54,15 @@ Rationale: Enable students to view their teammates directly within the workspace
 Changelog
 * Added team information tab in assessment workspace to display the team members
 
+Outstanding issues
+* Standardise and clean up UI elements
+
 ### Feature 5: Migrate to tanstack table. (In Progress)
 
 Changelog
 * Migrated table in ground control to tanstack.
 * Added filter (by assessment types) for ground control table.
+
 
 
 
